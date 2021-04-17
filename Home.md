@@ -1,2 +1,2 @@
 Welcome to the dev-note wiki!
-[[test]]
+[[테스트|test]]
