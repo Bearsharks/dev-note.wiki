@@ -2,12 +2,12 @@
 브라우저와 웹서버가 데이터를 주고받는 방식을 정하는 어플리케이션 레이어의 프로토콜로 웹페이지를 구성하는 거의 대부분의 자원(html, css, scripts, video, image, json, ...)은 이 방식으로 요청하고 이 방식으로 응답한다.
 
 - [HTTP 메세지 구조](#home)
-  * [1. 대칭형](#1-대칭형)
-  * [2. 비대칭형](#2-비대칭형)
+  * [1. 대칭형](#home)
+  * [2. 비대칭형](#home)
+- [REST와 RESTful](#home)
 - [관련 사항들](#home)
-  * [쿠키](#home)
-  * [캐시](#home)
-  * [세션](#home)
+  * [세션과 쿠키](#home)
+  * [캐시](#home) 
   * [CORS](#home)
 
 # HTTP 메세지 구조
@@ -25,6 +25,14 @@ HTTP 메세지는 헤드(시작줄+헤더)와 본문으로 나눌 수 있다.
 * 본문 : 본문이다.
 
 # REST와 RESTful
+**Representational State Transfer architecture**
+HTTP요청과 응답에서 자원에 대한 표현(Representational State)의 전송(Transfer)은 이렇게 하는 것이 좋다며 REST architecture를 제안했고 이에 따라 앱을 구현하면 Restful한 앱이 된다.
 
-Representational State Transfer
-응답코드에 대해
+**URI와 HTTP METHOD로 대상과 행위를 표현한다.**
+* uri로 자원을 지정 할 때는 명사와 /로 표현한다. 집합이면 복수로 객체면 단수로 표현한다.
+    * ex) /users/(?id)/infos/name
+* 해당 자원을 어떻게 할 지는 HTTP 메소드(GET, POST, PUT, DELETE, PATCH) 들로 표현한다.
+* 서버는 요청에 대해 잘 응답한다. [응답코드](https://developer.mozilla.org/ko/docs/Web/HTTP/Status)의 의미에 맞게 응답한다.
+
+
+
