@@ -9,7 +9,7 @@ npm install node-sass --save
 
 그리고 그 css를 사용하려면 import './App.scss';와 같이 임포트하여 사용함
 
-# how to
+# How to
 ```
 //@mixin으로 선언
 @mixin test ($t : 10px){//기본인자 지정가능
