@@ -5,9 +5,9 @@
 ```
 npm install node-sass --save
 ```
-로 설치 후  src/App.css -> src/App.scss(혹은 src/App.sass) 처럼 이름을 바꿔준다. 그러면 자동적으로 컴파일해서 반영이 된다.
+로 설치 한 후에,  src/App.css -> src/App.scss(혹은 src/App.sass) 처럼 이름을 바꿔준다. 그러면 자동적으로 컴파일해서 반영이 된다.
 
-그리고 그 css를 사용하려면 import './App.scss';와 같이 임포트하여 사용함
+그리고 그 css를 사용하려면 import './App.scss';와 같이 임포트하여 사용한다.
 
 # How to
 ```
