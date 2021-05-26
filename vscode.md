@@ -3,4 +3,6 @@
 ```
 npm i -D eslint
 node_modules/.bin/eslint --init
+npm i prettier -D -E
+npx prettier test.js
 ```
