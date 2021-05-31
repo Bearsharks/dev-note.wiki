@@ -49,4 +49,4 @@ $var1: #333;
 }
 
 ```
-[공식 레퍼런스](https://sass-lang.com/documentation)
+더 상세한 사항은 [공식 레퍼런스](https://sass-lang.com/documentation)에서 확인 할 수 있다.
