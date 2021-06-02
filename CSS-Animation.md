@@ -22,6 +22,7 @@ css로 애니메이션을 만드는 두가지 방법
 참고 . [[https://developer.mozilla.org/ko/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions]]
 
 # 2. animation
+transition는 애니메이션의 처음과 끝만 정의할 수 있지만 animation을 이용하면 더 구체적으로 애니메이션 구현 가능하다.
 ```
 @keyframes hidden {
   0% {
