@@ -62,7 +62,7 @@ BEM(Block__Element--Modifier)
 <!-- 잘못된 방식 theme라는 이름의 modifier를 동시에 사용함 -->
 <button class="test-btn test-btn--theme_light test-btn--theme_dark"/>
 ```
-# [[properties]]
+# [[Properties]]
 
 # [[SASS]]
 
