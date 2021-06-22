@@ -6,5 +6,5 @@ mix-blend-mode : <blend-mode>
 isolation: isolate; /*다른 배경과 분리하고 싶다면 적용*/
 }
 ```
-색상 혼합방법에 대해선 (<blend-mode>)[https://developer.mozilla.org/ko/docs/Web/CSS/blend-mode]를 참고
+색상 혼합방법에 대해선 [blend-mode](https://developer.mozilla.org/ko/docs/Web/CSS/blend-mode)를 참고
 
