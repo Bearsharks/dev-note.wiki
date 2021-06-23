@@ -33,4 +33,23 @@ promise.then((param)=>{
 resolve를 promise에 전달된 콜백함수에서 사용하면 resolve(param)는 새로운 promise객체를 생성하며, 체이닝된 다음 .then(cb)의 cb를 실행하고 cb에 param을 넘겨준다. 
 체이닝 순서대로 처리하다 어느 곳에서든 에러가 발생했고, reject(err)를 따로 처리 하지 않았다면 체이닝 순서의 다음 .catch에서 err를 처리하게 한다.
 
- async/await/promise/
+# 3. async /await
+async function의 구문과 구조가 동기 함수와 비슷하기 때문에 쉽게 읽히고 이해하기 쉽다. async function은 항상 promise객체를 반환한다.
+
+```
+module.exports = async function (context, req) {
+    let VERIFY_URL = `https://www.google.com/recaptcha/api/siteverify?secret=${SECRET_KEY}&response=${req.body['g-recaptcha-response']}`;
+    try{ 
+        let recaptchaData = await axios({
+            method: 'POST',
+            url: VERIFY_URL
+        });
+        if(recaptchaData.data.success === false && recaptchaData.data.score < 0.6){
+            context.res = {status: 400};
+            return;
+        }        
+    }catch(err){
+        context.res = {status: 500};
+    }
+}
+```
