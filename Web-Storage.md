@@ -21,3 +21,31 @@ let myobj = {'cat' : tom, 'mouse' : jerry};
 storage.setItem('test', JSON.stringify(myobj));
 JSON.parse(sstorage['test']); // {'cat' : tom, 'mouse' : jerry};
 ```
+
+
+# 4. cache storage
+서버에 요청하는 url를 통해 이전에 요청한 적이 있다면 새로 서버에 요청하는 대신 브라우저가 가지고 있는 cache storage에 저장된 정보를 사용한다.
+```
+//example
+const test= async () => {
+  const req = {url : 'someurl', method : 'get ..... } ;
+  const cacheStorage = await caches.open('mycache');
+  const cached_res = await cacheStorage.match(req );
+
+  try {
+    if (cached_res) {
+      doSomething();
+    } else {
+      const res = await 요청하기(req);
+      await cacheStorage.put(req, res);
+    }
+  } catch (err) {
+    console.error(err);
+  }
+};
+test();
+```
+
+# 5. IndexedDB
+브라우저가 지원하는 관계형 데이터베이스 sql를 사용하지않고 인덱스를 이용해서 데이터를 읽고 쓴다.
+
