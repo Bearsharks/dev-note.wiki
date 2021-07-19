@@ -8,7 +8,7 @@ promise는 비동기 함수들을 체이닝하여 순차적으로 처리하게 �
 - promise는 3가지 상태(Fulfilled, Rejected, Pending)를 가지고, 초기 상태는 pending이다. promise는 생성 시 콜백으로 execute 함수를 받아서 생성자에서 내부적으로 실행한다.
 - execute 함수는 개발자가 구현한다. execute함수는 resolve와 reject라는 promise의 내부 매소드를 인자로 받는데, 각각 execute 작업의 성공과 실패를 처리한다. 
 - execute에서 작업이 성공하면 resolve에 성공 결과에 따른 값(param)을 인자로 넣어 실행해야한다. resolve는 체이닝된 다음 then에 전달 된 콜백함수를 그 param을 인자로 하여 실행하고, 이를 반복하여 비동기 처리에 순서를 보장한다.
-- execute는 작업이 실패하면 하면 execute함수는 reject에 실패에 따른 값(error)을 인자로 넣어 실행하고, reject는 다음 번 catch에 전달 된 콜백함수를 그 error를 인자로 하여 실행해서 에러를 처리한다.
+- execute는 작업이 실패하면 reject에 실패에 따른 값(error)을 인자로 넣어 실행하고, reject는 다음 번 catch에 전달 된 콜백함수를 그 error를 인자로 하여 실행해서 에러를 처리한다.
 - then과 catch는 promise객체를 반환하기 때문에 다음 .then()이나 .catch()를 이어서 실행 할 수 있고, 이를 반복한다.
 - 이렇게 연결된 순서에 따라 비동기 처리가 차례로 이어지게 되는데, 이를 chaining이라고 한다.
 
