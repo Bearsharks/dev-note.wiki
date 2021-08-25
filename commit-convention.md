@@ -1,4 +1,6 @@
-git commit 규칙에 대해서 정리합니다. 기본 양식은 아래와 같습니다.
+git commit 규칙에 대한 정리. 
+
+기본 양식은 아래와 같습니다.
 ```
 <type>[optional scope]: <description>
 
