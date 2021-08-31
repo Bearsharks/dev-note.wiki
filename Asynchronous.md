@@ -18,7 +18,7 @@ var promise = new Promise(function (resolve, reject) {
   dosomething...
   
   if(err) reject(err);
-  return resolve(param);
+  return param;
 });
 
 promise.then((param)=>{
