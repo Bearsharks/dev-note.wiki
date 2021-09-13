@@ -25,6 +25,8 @@ const workercode = () => {
         const img = await this.createImageBitmap(imgblob);//blob으로 이미지비트맵을 만들어서
         ctx.drawImage(img, 0, 0, canvas.width, canvas.height);//이 이미지를 캔버스에 그릴 수 있다.
 //위와 같은 방식으로 비동기적으로 캔버스에 이미지를 그릴 수 있다.
+//워커에서 그리면 canvas에 반영되고,
+//반영된 canvas는 다른 canvas에서 제한없이 접근 가능하다.
     }
 };
 ...
