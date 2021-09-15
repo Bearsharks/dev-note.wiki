@@ -165,3 +165,37 @@ const b = getSingletonObject();
 ## 타입스크립트에서 offscreencanvas타입오류날때
 npm i @types/offscreencanvas  
 한다.
+
+## 타입스크립트로 웹워커 코딩하기
+comlink 라이브러리와 worker-loader를 사용한다.
+
+webpack.config.js에  
+const WebWorkerPlugin = require('worker-plugin');로 플러그인으로 불러와서  
+plugins에 new WebWorkerPlugin();을 추가한다.   
+혹은 webpack5를 사용하고 있다면 new Worker(new URL('./worker.js', import.meta.url));와 같은 방식으로 웹워커 코드를 번들링 할 수 있다.
+
+
+아래와 같이 사용한다.
+```
+//worker.ts
+import { expose } from 'comlink'
+async function doSomething(data) {
+    const canvas = data.canvas;
+    const imageInfos = data.imageInfos;
+    ...
+}
+const worker = {
+    doSomething
+}
+export type MosaicWorker = typeof worker;
+
+expose(worker);
+
+//main.ts
+    ...
+    const worker = new Worker('./MosaicMaker2', { name: "mosaworker", type: 'module' });
+    const { doSomething } = wrap<import('./worker').MosaicWorker>(worker);
+    const data = { canvas: offscreen, imageInfos: imageInfos };
+    doSomething(transfer(data, [data.canvas as any]));
+    ...
+```
