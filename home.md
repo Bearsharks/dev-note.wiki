@@ -160,3 +160,8 @@ const b = getSingletonObject();
 
 #### 객체지향과 함수형의 차이
 변수할당을 금지했는지 함수포인터사용을 금지했는지가 차이점
+
+
+## 타입스크립트에서 offscreencanvas타입오류날때
+npm i @types/offscreencanvas  
+한다.
