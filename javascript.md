@@ -63,11 +63,11 @@ console.log(test1.getVal()); //2
 console.log(test2.getVal()); //0
 ``` 
 
-## 테스크큐
+# 테스크큐
 
-# [[Asynchronous]]
+## [[Asynchronous]]
 
-#  병렬처리
+# 병렬처리
 * io와 파싱, 웹워커는 다른 스레드에 위임하여 처리 할 수 있다. 
 * 위임한 일이 끝나면 이벤트 큐에 콜백 함수를 집어넣는다. 
 
