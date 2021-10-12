@@ -32,7 +32,62 @@ R이 BCNF를 만족하게 하는 알고리즘
 
 # SQL
 ## 기본
+```
+CREATE TABLE <name> (
+    <list of elements> 
+    <list of elements> DEFAULT <value>
+    PRIMARY KEY (ele1, ele2, ...)
+);		
+UNIQUE와 PRIMARY KEY의 차이는 null 허용 여부와 index 생성여부 등이 있다.
 
+DROP TABLE <name>;
+
+attribute 추가 제거
+ALTER TABLE <name> ADD
+<attribute declaration>;
+
+ALTER TABLE <name> DROP
+<attribute>;
+
+조회
+select <attribute1, attribute2, ...>
+from <TABLE NAME>
+where <conditions>
+conditions종류 : =, <, >, AND, OR, LIKE, NOT LIKE 패턴 "%ab_"
+
+릴레이션 연산
+(SFW )INTERSECT, UNION, DIFFERENCE (SFW)
+
+조인
+theta join
+
+CROSS JOIN
+
+암묵적 조인 이너 조인
+SELECT beer
+FROM Likes, Frequents
+WHERE bar = ‘Joe’’s Bar’ AND Frequents.drinker = Likes.drinker;
+자연 조인
+
+Aggregations
+SUM, AVG, COUNT, MIN, and MAX 등등
+SELECT COUNT(DISTINCT price) 중복제거
+FROM Sells
+WHERE beer = ‘Bud’;
+
+Grouping
+SELECT drinker, AVG(price)
+FROM Frequents, Sells
+WHERE beer = ‘Bud’ AND
+	Frequents.bar = Sells.bar
+	GROUP BY drinker;
+HAVING
+SELECT beer, AVG(price)
+FROM Sells
+GROUP BY beer
+HAVING COUNT(bar) >= 3
+
+```
 ## 뷰
 
 ## 트랜잭션
