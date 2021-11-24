@@ -23,5 +23,5 @@ webpack dev server
 바벨(babel)
 ts 
 로더 플러그인
-
+설정은 webpack.config.js
 로더들은 [[https://webpack.js.org/loaders/]] 에서 정보찾기 가능
