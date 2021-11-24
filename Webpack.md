@@ -18,10 +18,13 @@ HTML, CSS, Javascript, Images 등 웹상의 자원들을 한데 모아주는 번
 
 
 # 필요한것
-webpack dev server
-웹팩(webpack)
-바벨(babel)
-ts 
-로더 플러그인
-설정은 webpack.config.js
+webpack dev server  
+웹팩(webpack)  
+바벨(babel)  
+ts   
+로더   
+플러그인  
+설정은 webpack.config.js  
 로더들은 [[https://webpack.js.org/loaders/]] 에서 정보찾기 가능
+
+플러그인의 배열에는 생성자 함수로 생성한 객체 인스턴스만 추가될 수 있습니다.
