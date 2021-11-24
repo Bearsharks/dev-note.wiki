@@ -11,8 +11,17 @@ HTML, CSS, Javascript, Images 등 웹상의 자원들을 한데 모아주는 번
 번들링 결과를 저장 할 곳을 지정한다.  
 
 3. Loader
-어떤 것을 다른 것으로 변환해 주는 것을 Loader라고 한다. 다른 자원들을 웹팩이 이해 할 수 있도록 Javscript이나 JSON으로 변환해주거나, es6를 es5로 변환해주거나 어떤 것을 다른 것으로 변환해주는 것을 말한다.
+어떤 것을 다른 것으로 변환해 주는 것을 Loader라고 한다. 다른 자원들을 웹팩이 이해 할 수 있도록 Javscript이나 JSON으로 변환해주거나, es6를 es5로 변환해주거나 어떤 것을 다른 것으로 변환해주는 것을 말한다.(전처리)
 
 4. plugin
-번들링 결과를 변환한다. minify, 난독화 등
+번들링 결과를 변환한다. minify, 난독화 등(후처리)
 
+
+# 필요한것
+webpack dev server
+웹팩(webpack)
+바벨(babel)
+ts 
+로더 플러그인
+
+로더들은 [[https://webpack.js.org/loaders/]] 에서 정보찾기 가능
