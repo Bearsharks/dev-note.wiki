@@ -28,3 +28,13 @@ ts
 로더들은 [[https://webpack.js.org/loaders/]] 에서 정보찾기 가능
 
 플러그인의 배열에는 생성자 함수로 생성한 객체 인스턴스만 추가될 수 있습니다.
+
+#설치과정
+npm install --save-dev html-webpack-plugin
+npm install --save-dev clean-webpack-plugin
+npm install --save-dev style-loader 
+npm install sass-loader sass --save-dev
+pm install -D babel-loader @babel/core @babel/preset-env webpack
+npm i css-loader -D
+npm i webpack webpack-cli -D
+npm init -y
