@@ -35,6 +35,7 @@ npm install --save-dev clean-webpack-plugin
 npm install --save-dev style-loader 
 npm install sass-loader sass --save-dev
 pm install -D babel-loader @babel/core @babel/preset-env webpack
+npm install --save-dev babel-loader @babel/core @babel/preset-env @babel/preset-react
 npm i css-loader -D
 npm i webpack webpack-cli -D
 npm init -y
