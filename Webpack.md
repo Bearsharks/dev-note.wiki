@@ -11,11 +11,17 @@ HTML, CSS, Javascript, Images 등 웹상의 자원들을 한데 모아주는 번
 번들링 결과를 저장 할 곳을 지정한다.  
 
 3. Loader
-어떤 것을 다른 것으로 변환해 주는 것을 Loader라고 한다. 다른 자원들을 웹팩이 이해 할 수 있도록 Javscript이나 JSON으로 변환해주거나, es6를 es5로 변환해주거나 어떤 것을 다른 것으로 변환해주는 것을 말한다.(전처리)
+어떤 것을 다른 것으로 변환해 주는 것을 Loader라고 한다.  
+필요한 자원들을 javscript로 웹팩이 이해할 수 있도록 자바스크립트나 json으로 변환시키는 역할을 한다.
+es6를 es5로 변환해주거나 어떤 것을 다른 것으로 변환해주는 것을 말한다.(전처리)  
+주로 file, babel, sass 등을 사용한다.
 
 4. plugin
-번들링 결과를 변환한다. minify, 난독화 등(후처리)
+번들링 결과를 이용해서 다른 필요한 작업을 한다.
+- minify, 난독화, html파일 생성 등
 
+
+이런 패키지 결과를 웹서버에서 전달해주면 하나의 웹앱이 완성되는 것
 
 # 필요한것
 webpack dev server  
@@ -30,12 +36,18 @@ ts
 플러그인의 배열에는 생성자 함수로 생성한 객체 인스턴스만 추가될 수 있습니다.
 
 #설치과정
-npm install --save-dev html-webpack-plugin
-npm install --save-dev clean-webpack-plugin
-npm install --save-dev style-loader 
-npm install sass-loader sass --save-dev
-pm install -D babel-loader @babel/core @babel/preset-env webpack
-npm install --save-dev babel-loader @babel/core @babel/preset-env @babel/preset-react
-npm i css-loader -D
-npm i webpack webpack-cli -D
-npm init -y
+> npm init -y
+> 웹팩
+> npm i -D webpack webpack-cli webpack-dev-server
+> 스타일관련
+> npm i -D style-loader css-loader sass-loader sass 
+> 바벨, 리액트, 타입스크립트 
+> npm i react react-dom
+> npm i -D typescript @types/react @types/react-dom
+> tsc --init // create tsconfig.json
+> npm i -D @babel/core @babel/preset-env @babel/preset-react @babel/preset-typescript
+> npm i -D babel-loader
+> 플러그인 
+> npm install --save-dev html-webpack-plugin
+> npm install --save-dev clean-webpack-plugin
+
