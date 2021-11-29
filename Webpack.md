@@ -36,20 +36,20 @@ ts
 플러그인의 배열에는 생성자 함수로 생성한 객체 인스턴스만 추가될 수 있습니다.
 
 #설치과정
-> npm init -y
-> 웹팩
-> npm i -D webpack webpack-cli webpack-dev-server
-> 스타일관련
-> npm i -D style-loader css-loader sass-loader sass 
-> 바벨, 리액트, 타입스크립트 
-> npm i react react-dom
-> npm i -D typescript @types/react @types/react-dom
-> tsc --init // create tsconfig.json
-> npm i -D @babel/core @babel/preset-env @babel/preset-react @babel/preset-typescript
-> npm i -D babel-loader
-> 플러그인 
-> npm install --save-dev html-webpack-plugin
-> npm install --save-dev clean-webpack-plugin  
+> npm init -y  
+> 웹팩  
+> npm i -D webpack webpack-cli webpack-dev-server  
+> 스타일관련  
+> npm i -D style-loader css-loader sass-loader sass   
+> 바벨, 리액트, 타입스크립트   
+> npm i react react-dom  
+> npm i -D typescript @types/react @types/react-dom  
+> tsc --init // create tsconfig.json  
+> npm i -D @babel/core @babel/preset-env @babel/preset-react @babel/preset-typescript  
+> npm i -D babel-loader  
+> 플러그인     
+> npm install --save-dev html-webpack-plugin  
+> npm install --save-dev clean-webpack-plugin    
 
 tsconfig.json   
 "compilerOptions" 에 "jsx": "react" 추가
