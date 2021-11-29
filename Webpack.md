@@ -49,5 +49,7 @@ ts
 > npm i -D babel-loader
 > 플러그인 
 > npm install --save-dev html-webpack-plugin
-> npm install --save-dev clean-webpack-plugin
+> npm install --save-dev clean-webpack-plugin  
 
+tsconfig.json   
+"compilerOptions" 에 "jsx": "react" 추가
