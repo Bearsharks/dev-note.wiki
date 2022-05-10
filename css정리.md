@@ -23,11 +23,12 @@ n을 늘려가면서 수식과 같은 것:nth-of-type(An+B)
 
 # units
 크기
-## px : 화소 크기 주로 절대 단위
-## em : 기본 값의 몇 배인지 상대적인 크기 상속된 값이 10px인데 font-size:2em이면 두 배의 크기가 된다.
-### rem : 루트 대비 몇배인지
-## % : 상속된 크기의 상대적인 크기
-###  vw vh vmax vmin : 뷰포트기준 몇퍼센트인지 min max는 너비 높이 중 큰것 작은 것 기준 비율
+1. px : 화소 크기 주로 절대 단위
+2. em : 기본 값의 몇 배인지 상대적인 크기 상속된 값이 10px인데 font-size:2em이면 두 배의 크기가 된다.
+3. rem : 루트 대비 몇배인지
+4. % : 상속된 크기의 상대적인 크기
+5.  vw vh vmax vmin : 뷰포트기준 몇퍼센트인지 min max는 너비 높이 중 큰것 작은 것 기준 비율
+
 색상
 | 단위	| 사용예 |
 |---|---|
@@ -37,3 +38,12 @@ n을 늘려가면서 수식과 같은 것:nth-of-type(An+B)
 |RGBA (Red, Green, Blue, Alpha/투명도)|	rgba(255, 255, 0, 1)|
 |HSL (Hue/색상, Saturation/채도, Lightness/명도) |	hsl(0, 100%, 25%)|
 |HSLA (Hue, Saturation, Lightness, Alpha)	|hsla(60, 100%, 50%, 1)|
+
+# display
+1. block 
+
+2. inline
+크기지정 불가 개행되지 않음 상, 하 여백은 line-height로 조절함
+
+3. inline-block
+크기조절되는 inline 요소
