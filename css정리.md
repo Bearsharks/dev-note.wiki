@@ -18,5 +18,22 @@
 선택된 것 중 처음인것과 마지막 중간 : first-child last-child nth-child(n)  
 선택된 것 중 같은 형제들 중 맨 처음에 등장하는 것 맨 나중에 등장하는 것:first-of-type last-of-type  
 n을 늘려가면서 수식과 같은 것:nth-of-type(An+B)  
-형제들중 유일한것:only-of-type  
+형제들 중 유일한 것:only-of-type  
 자식이 없는:empty  
+
+# units
+크기
+## px : 화소 크기 주로 절대 단위
+## em : 기본 값의 몇 배인지 상대적인 크기 상속된 값이 10px인데 font-size:2em이면 두 배의 크기가 된다.
+### rem : 루트 대비 몇배인지
+## % : 상속된 크기의 상대적인 크기
+###  vw vh vmax vmin : 뷰포트기준 몇퍼센트인지 min max는 너비 높이 중 큰것 작은 것 기준 비율
+색상
+| 단위	| 사용예 |
+|---|---|
+|Colors	| red |
+|HEX 코드 단위 (Hexadecimal Colors)	|#000000|
+|RGB (Red, Green, Blue)	|rgb(255, 255, 0)|
+|RGBA (Red, Green, Blue, Alpha/투명도)|	rgba(255, 255, 0, 1)|
+|HSL (Hue/색상, Saturation/채도, Lightness/명도) |	hsl(0, 100%, 25%)|
+|HSLA (Hue, Saturation, Lightness, Alpha)	|hsla(60, 100%, 50%, 1)|
