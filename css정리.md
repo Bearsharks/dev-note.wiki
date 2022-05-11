@@ -95,6 +95,11 @@ float를 지정하면 해당 요소는 부모 요소가 높이를 파악하지 �
 
 # CSS의 적용순서
 
-1. 우선순위 !important > style attribute > 나머지
-2. 선택자 별 id > class/attr/가상선택자 > tag > * > 나머지
+* 적용 방식 별 우선순위 !important > style attribute > 나머지
+* 선택자 별 우선순위 id > class/attr/가상선택자 > tag > * > 나머지
 3. 동일한 경우 나중에 선언된 것이 우선
+
+# 서버 폰트 로딩
+
+# 미디어쿼리 반응형
+# Flexbox
