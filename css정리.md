@@ -1,6 +1,6 @@
 # html에 css 연동방법
 ```
-링크
+링크방식
 <link rel="stylesheet" href="css/style.css">
 임베드
 <style>
@@ -10,7 +10,7 @@
 인라인
 <h1 style="color: red">Hello World</h1>
 ```
-임베드나 인라인을 이용하는 것보다 링크로 html에서 스타일을 분리하는 것을 추천
+embed나 inline을 이용하는 것보다 링크로 html에서 스타일을 분리하는 것을 추천
 
 # 선택자
 여러개 선택 : , 바로뒤형제 : + 바로뒤형제들 : ~   
@@ -47,3 +47,54 @@ n을 늘려가면서 수식과 같은 것:nth-of-type(An+B)
 
 3. inline-block
 크기조절되는 inline 요소
+
+# font&text 관련
+* letter-spacing
+* text-decoration
+
+* white-space
+줄바꿈, 공백, 들여쓰기 같은 공백요소에 대한 스타일을 정의한다. 
+
+| 값 |	개행(엔터) |	공백반영 |	자동줄바꿈 |
+|---|---|---|---|
+|normal	|무시	|1번만	|O|
+|nowrap	|무시	|1번만	|X|
+|pre	|반영	|그대로 	|X|
+|pre-wrap|	반영|	그대로 |	O|
+|pre-line|	반영|	1번만 |	O|
+
+* word-break
+```
+단어를 고려하여 강제개행
+    .word-wrap  { word-wrap: break-word; } 
+단어를 고려하지 않고 강제개행
+    .word-break { word-break: break-all; }
+```
+
+
+# 인라인 요소들의 세로 가운데 정렬방법
+1. block인 박스에 line-height로 inline 요소들의 세로 가운데 정렬을 할 수 있다. 행높이와 동일하게 지정한다.
+- 2줄이상인경우 부모요소 바깥쪽으로 넘어가게 되니 한 줄일 때만 사용하는게 좋다.  
+2. vertical-align: middle;을 사용한다. 다만 inline요소들만 적용된다.
+3. 그냥 flex를 사용한다.
+
+
+# 말줄임 적용하기
+```
+.truncate {
+  width: 150px;             /* width가 지정되어 있어야 한다. */
+  white-space: nowrap;      /* 자동 줄바꿈을 방지 */
+  overflow: hidden;         /* 반드시 "visible" 이외의 값이 지정되어 있어야 한다. */
+  text-overflow: ellipsis;  /* ellipsis or clip */
+}
+```
+
+# float속성과 clear
+float를 지정하면 해당 요소는 부모 요소가 높이를 파악하지 않는다. float가 적용된 자식요소의 높이가 높다면 부모요소 밖으로 표시되어 다른 요소들을 가려버리는 문제가 발생한다.
+그렇기 때문에 clear속성을 이용한다. float적용된 요소의 형제요소에 clear:both;를 적용하면 모든 float요소보다 아래까지 내려서 표시되고 결국 부모요소는 모든 자식요소를 모두 감싼 형태로 표시된다. 형제요소가 없다면 :after 가상요소를 활용하는 방법도 있다.
+
+# CSS의 적용순서
+
+1. 우선순위 !important > style attribute > 나머지
+2. 선택자 별 id > class/attr/가상선택자 > tag > * > 나머지
+3. 동일한 경우 나중에 선언된 것이 우선
