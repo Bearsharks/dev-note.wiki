@@ -100,6 +100,17 @@ float를 지정하면 해당 요소는 부모 요소가 높이를 파악하지 �
 3. 동일한 경우 나중에 선언된 것이 우선
 
 # 서버 폰트 로딩
+로컬에 폰트가 없더라도 url로 지정된 폰트를 다운받아 사용 할 수 있는 방법 
+```
+@font-face {
+  font-family:"Nanum Gothic";
+  src:url("NanumGothic.eot"); /* IE 9 호환성 보기 모드 대응 */
+  src:local("☺"),             /* local font 사용 방지. 생략 가능 */
+      url("NanumGothic.eot?#iefix") format('embedded-opentype'), /* IE 6~8 */
+      url("NanumGothic.woff") format('woff'); /* 표준 브라우저 */
+}
 
+* { font-family: "Nanum Gothic", sans-serif; }
+```
 # 미디어쿼리 반응형
 # Flexbox
