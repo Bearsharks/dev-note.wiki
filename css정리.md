@@ -112,5 +112,35 @@ float를 지정하면 해당 요소는 부모 요소가 높이를 파악하지 �
 
 * { font-family: "Nanum Gothic", sans-serif; }
 ```
-# 미디어쿼리 반응형
+# 미디어쿼리와 반응형디자인
+미디어 쿼리는 스크린이나 미디어의 종류에 따라 서로 다른 스타일을 지정하게 해준다.
+```
+@media not|only mediatype and (expressions) {
+  CSS-Code;
+}
+@media only screen and (min-width : 1200px) {
+
+}
+@media only screen and (max-width : 1200px) {
+
+}
+@media screen and (max-width: 800px) {
+    * { color: blue; }
+}
+```
+
 # Flexbox
+* align-content : 여러줄 정렬 방식
+* justify-content : 가로정렬
+* align-items: normal : 세로정렬
+
+## flex-basis flex-grow flex-shrink
+- flex-basis는 아이템들의 기본크기  
+- flex-grow는 지정한 비율만큼 부모를 꽉 채운다.
+- flex-shrink는 0일 때 basis크기보다 줄어들지 않음을 의미한다.  
+기본 값은 flex-basis : auto; flex-grow:0; flex-shrink: 1;
+
+
+
+
+
