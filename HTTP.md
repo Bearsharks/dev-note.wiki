@@ -25,8 +25,8 @@ HTTP 메세지는 헤드(시작줄+헤더)와 본문으로 나눌 수 있다.
 * 본문 : 본문이다.
 
 # REST와 RESTful
-**Representational State Transfer architecture**
-HTTP요청과 응답에서 자원에 대한 표현(Representational State)의 전송(Transfer)은 이렇게 하는 것이 좋다며 REST architecture를 제안했고 이에 따라 앱을 구현하면 Restful한 앱이 된다.
+**Representational State Transfer architecture**\
+HTTP요청과 응답에서 자원에 대한 표현(Representational State)의 전송(Transfer)에 대한 방법론으로 REST architecture를 제안했고 이에 따라 앱을 구현하면 Restful한 앱이 된다.
 
 **URI와 HTTP METHOD로 대상과 행위를 표현한다.**
 * uri로 자원을 지정 할 때는 명사와 /로 표현한다. 집합이면 복수로 객체면 단수로 표현한다.
